@@ -1,9 +1,8 @@
-## Interface: 11404
+## Interface: 30300
 ## Title: AbandonTracker
 ## Notes: Tracks abandoned quests and their related items
 ## Author: Tin Fiolić
-## Version: 1.02
-## Dependencies: Questie
+## Version: 1.335.2
 ## SavedVariables: AbandonTrackerDB
 
 AbandonTracker.lua
